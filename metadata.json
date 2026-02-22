@@ -1,0 +1,5 @@
+{
+  "name": "LivePoll - Real-time Polling Platform",
+  "description": "A real-time polling platform where users can create polls, vote, and see live results with dynamic charts.",
+  "requestFramePermissions": []
+}
