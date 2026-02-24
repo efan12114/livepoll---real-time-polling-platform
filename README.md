@@ -52,3 +52,9 @@ We follow conventional commits:
 - `fix`: Bug fixes (e.g., `fix: resolve Redux state update bug`)
 - `style`: UI/UX improvements (e.g., `style: add charts for visualization`)
 - `docs`: Documentation updates (e.g., `docs: update README`)
+  
+**
+## netlify deployment link
+ ```bash
+https://livepoll-real-time-polling-platform.netlify.app/
+```
